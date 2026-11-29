@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Cortex Lab project mark" width="112">
+  <img src="docs/readme/cortex-archivist.webp" alt="Violet nautilus archivist holding a notched memory tile" width="220">
 </p>
 
 <h1 align="center">Cortex Lab</h1>
